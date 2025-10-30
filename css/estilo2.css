@@ -1,0 +1,123 @@
+*{
+	box-sizing: border-box;
+}
+body
+{
+	font-family: "roboto";
+	font-size: 13px;
+}
+p {
+	color: black;	
+}
+
+a {
+	display: inline-black;
+	text-decoration: none;
+}
+header {
+	background-color: salmon;
+	padding: 10px 0;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	border: 2px solid pink;
+	z-index: 2;
+}
+header .container {
+    display: flex;
+    justify-content: space-between ;
+    align-items: center;
+}
+header .container img {
+	width: 80px;
+}
+header .container nav a {
+	color: black;
+	margin: 0 15px;
+}
+header .container .logo {
+	border-radius: 50%;
+	border: 3px solid black;
+	width: 100px;
+}
+header .container h1 {
+	font-family: impact;
+	color: white;
+	font-size: 30PX;
+	letter-spacing: 10px;
+	text-shadow: -3px -3px 1px #000, 2px 2px 1px #000 ;
+}
+
+#inicio {
+	position: relative;
+}
+#inicio img {
+	width: 100%;
+	display: block;
+}
+#inicio .bloque-inicio {
+	position: absolute;
+	top: 30%;
+	left: 30%;
+	width: 600px;
+	text-align: justify;
+	margin-left: -200px
+	
+}
+#inicio .bloque-inicio h1 {
+	color: #00FFCC;
+	text-shadow: -2px -2px 2px #000;
+	font-size: 45px;
+	
+}
+
+#inicio .bloque-inicio p {
+	color: white;
+	font-size: 20px;
+}
+.boton {
+	text-align: center;
+	text-decoration:none;
+	padding: 15px 20px;
+}
+.boton.boton-azul {
+	color: white;
+	background-color: blue;
+	font-size: 30px;
+	border: solid;
+}
+.boton.boton-azul:hover {
+	background-color: white;
+	color: black;
+}
+#nosotros{
+	background-color: black;
+	background-size: cover; 
+}
+#nosotros p {
+	color: white;
+	text-align: justify;
+	font-size: 26px;
+}
+#nosotros h1 {
+	color: red;
+	text-shadow: -2px -2px 1px pink;
+	font-size: 45px;
+	animation: mover-izquierda-derecha 5s infinite;
+}
+@keyframes mover-izquierda-derecha {
+	from {
+	    transform: translateX(-100px);
+	}
+	to {
+		transform: translateX(200px)
+	}
+
+}
+.seccion {
+	padding-top: 60px;
+	padding-bottom: 60px;
+	padding-left: 30px;
+	padding-right: 30px;
+}
