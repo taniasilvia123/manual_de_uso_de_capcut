@@ -1,0 +1,1 @@
+# manual_de_uso_de_capcut
